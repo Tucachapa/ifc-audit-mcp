@@ -1,0 +1,4 @@
+{
+  "IfcWall": {"Pset_WallCommon": ["FireRating", "IsExternal"]},
+  "IfcDoor": {"Pset_DoorCommon": ["FireRating"]}
+}

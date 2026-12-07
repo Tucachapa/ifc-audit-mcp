@@ -1,0 +1,672 @@
+﻿Categorie;Type;GlobalId;Nom;Manques
+IfcBeam;Acier 100 x 200;0I1BmmHGlaGeGt78gQgZeH;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;0RVJiSVTIPHh06i5lSg46N;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;0YALcVsA5XHOFtRvNoXQbm;POUTRE-021;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;0ZnRqlQ5YpIhofwejqSU0u;POUTRE-021;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;0nUkcow2syJfoL2Mmp1ztO;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;1P845oWqLkGwbjaAGOZMAx;POUTRE-021;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;1i7LzsEu_5IfnMYZmE6RJ2;POUTRE-022;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;1oiQh8RHQ6HeUzj$xJiJlT;POUTRE-022;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;1vNh8Af0$lIPs2w6zS2mQm;POUTRE-021;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;1zT66rr3mzIvBCZr0uP_5U;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;21XS4iaBFCGAI6KnUvJvc8;POUTRE-022;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;245KDqnks2JhjM4oXM5Jo5;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;28dLYrXRoAGuAD5f4HO0x7;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;2CaUyp9FifHPGROqlnzXfR;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;2T0a8cAhHrHfSbsyC6vquu;POUTRE-022;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;33vZgC30o$JuASVCQybnid;POUTRE-021;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;36lUexeN5sGRcFgsvaaw2z;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;3OrP6I7$yhGe6GJ17JPIWC;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;3lVGyzNzZGGBI1smIevf7e;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 100 x 200;3yMpUfpchWHPdg7aPFtu9T;POUTRE-022;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 38 x 100;0pfqbnaqjeJOQQnEiOvcdo;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 38 x 100;1vzrnA1NXBJe75HaZD4EVr;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 38 x 100;21eouSytYLJe4oNX2cbpz9;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 38 x 100;3oigfpiaNAIfpCMmVPKyt5;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier 38 x 100;3sjh3s8q3mI9eu1iZgCYOP;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;0FxnQR__F6IguLb1QuLNPV;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;0GJ9jJXMLGHPCii7zJvtpo;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;0KndSNC0WgGOoxCWbvCDIf;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;0Wplen8RcqG9E8LWzoEcGs;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;0duK5FwEYMJOBJYyGtrqGm;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;0uc6gxItsLJwbHz0saFfNo;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;10q35$0axkJPyg$rdyI9bj;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1IpMTCcEKZGhzzqBbVds1F;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1LlDtBenicHuG0hbh3xcnc;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1Qw4zQ3Y83HB8WZ$ozchyU;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1UeuV9U0mHHPvvy_pN0rs_;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1Z1jQID5koHAYRxRZPHOGl;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1jILsTzHOwJu$KK6vlqi5A;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1oePEtxdH4IgYXhjzOCvFJ;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1pwHeKrq7SHBjkRxVUWgo3;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;1tJQGO0$z7Jglm7BsX9Eyt;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;2$chYPJfZ0GPqkD5BxIXsE;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;212QXEbdZxGxCtvp5NUHOd;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;2IriHRLOwUHwGyAPz3qTMZ;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;2aO5dPvTnAJPrbTsmKQSD1;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;2cs2iYl1gnG9q3_QdfaTHK;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;2kXYzkeMZdJBH60SbFe9Ch;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;35_90Qn_2AJAYQek9oltsE;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3C1RxgKyixHf71$4zkI87m;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3_$ZgKahbhGupZG87_qUcw;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3b2fOXq4twIBk5E4wxfrF9;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3dode0IZKjGRwjQhywtRuL;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3e$SXqNKsbHAqyMT1KylSj;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3nREXHZ28YHeLj07O_BqHv;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D10;3y7JT0lx6XHhEqXoHtIbns;POUTRE-020;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;05xXmnFt83Ju1SArz8aqLr;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;08jdq$JV0tIvZ$o9UOz4Kr;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;0Hv4y2pQAuGgpmQVlgkAao;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;0PcSOvPmcYJR_5dsoTqkZW;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;0aQ7ByIixFHwLXFN$Zj_M0;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;0wjWvXzK_VJBlJQ3J0FjK5;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;1PzgfvIelcHP2D7BFDpQBs;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;1ZZob4WsKhGBWJUTFpFrvf;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;1csVJ82iu4GPtkj30wG3_X;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;1i5eXd1GgRHgTk9XO$b0Zx;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;1y2Y6ve8XjJAReV0AwZtjT;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;21exMEaRC6GwvjtcMQV2Mn;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;221awuXerXIvVV8EkcCR0z;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;22c0p6YMA_Gv6YbhlO6wdQ;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;2D7J5ye3yVGB4wUD$w3551;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;2REIJKSseVHxAfFO6s48Uy;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;2plZ$2njcgGeWQ6YaV1ciq;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;2psbjdP8pFJO0Q6lTw43tU;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;2qMukVZ_MzHwIgSrpURQ0h;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;34yz_szfdNIR$t7L98YiUq;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;36bsyuDEcIJQVOAfxHNNlk;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;38OCRdQ9maHhl14sDWiR91;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;3KUjg7g5HzHuX3arxXtDjI;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;Acier D500;3UWHTH6T_cHfjvIEAWV_zk;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 5 24000 x 7053;0Gondxws6mIwAF9ykexiYD;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 5 24000 x 7053;0XywWFkMGNGQWYJdgJzxS5;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 5 24000 x 7053;2cU4nB0KWDGQmMCkq7LMLO;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 5 24000 x 7053;3P6XF4UyynIQxMojcEoQZi;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 5 24000 x 7053;3W_rdlul43JO$42pUCJ1u5;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 6 23999 x 4961;1z4Sk5DPv3J9FaYAgtCPB1;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA 6 24089 x 4833;3IlUToI8f2JeeOcUMUQvqJ;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT 4 22413 x 6438;0AnJat8tDwHe_ThhoB1DQ$;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT 4 22413 x 6438;12tddmZKooIQWaJ$SU6WRD;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT 4 22413 x 6438;3CfBW6WmRdGfrGMJKXhOC7;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT 4 22413 x 6438;3ERDBH2cLoIRkYorPKZnSM;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT 4 22413 x 6438;3NR6OUkNXCJgIfR32G3Yz5;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT3 23361 x 4718;1W2PIHQ$QAJwDEaHTG6TJO;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcBeam;VIGA INT3 23361 x 4718;1ohEi$85u2GvFbYipR0t8$;POUTRE-016;"Pset_BeamCommon.FireRating vide; Pset_BeamCommon.LoadBearing vide"
+IfcColumn;Acier 38 x 113;0952rgyJUEIPhPUtTh3FG5;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;0W2qjRzCLhIx39kpkc_LaC;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;0g_jicw1xwGvakMC6CZRm5;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;11kBEuS5YXHx9zYekb$KpM;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;1Ajzljgt0cHxoqaFwu0CTF;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;1Qz9SHlRniIBonyKgcjCRD;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;1YUqAqn0TxHPtEq6rW2lA_;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;1js38NmvHjG9D1k59i5MO3;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;2N6nYKmSDOJx10cD6AWYL_;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;3738l7R1hCHhsX33Lr1_nz;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;37HkviHmtbHvBezkIcNaHk;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;37QRTAQATlG8dk1zgXSkGY;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;3IN1H56FZ9JQ352peM0I3h;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;3JpMG_vQD7HRGzjCehfRsb;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier 38 x 113;3ZcCi4chQnIhwLEHhGJBon;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier D1000;0T$WCpUI1mIQthc$iNRpN3;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;0ZCubUiI32HRXlBc1jB9qv;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;0w$DGmfcuYJhzmkT23r532;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;179rzd4OPUGOCK_nnXZ5_1;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;1GOn$YEdqSGvEfOUT8$4kK;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;1m_aLZHuOpG9krXpJoTjJg;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;2$wKFm7JFnGB1zY7$ZRW_X;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;20FtCIyglXHPGvuEJwScR0;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;26PR75OJNAGBBrF1g6VR3B;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;2B5DmyIRoKIPoHeY_BSp8z;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;2Q4r3geKhSJf8m61JwHk9y;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D1000;2kaCTiSgCcIfR3BY96vr0k;POTEAU-005;"Pset_ColumnCommon.FireRating vide; Pset_ColumnCommon.LoadBearing vide"
+IfcColumn;Acier D600;0owzi6O_6UIeYGlHC5bJh4;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier D600;2D_KdeHzfAHOqKN5phImo7;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;Acier D600;2liU1fvBdGJRLEtAjZKTcS;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;0dLGI22qi8IQSg$mbKDcKp;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;0ohndTB25FHPhaH6RPA8Gj;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;1IeLSGqY_vIQqFg6YucZyB;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;1q1eHvqTLXJerZD4Z_lDir;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;2$_nhGZDPiJfoRI9Vs8RCK;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;21FXsJRP3BJ8qyFVCY$LL$;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;28kX0nz8VAG9_iEBdNBKCu;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;2YVbR_p_5jHeyHzTOI7HVZ;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;2gcmDHVGcIJOEX4oYSsVWe;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;37i7qjoi7$HwDJhkceKu2g;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;39o2FQ3UFkJfAMs_Et_jB9;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D1000;3fPDSb3xfyGPVlkB4G5ZXi;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;04r1btHqv878z2VewSbIgf;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;08zWqI9upNJRFYZFZCUdRa;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;0CyWcOT9UkHxQl04vIkhbL;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;0JAx$QGow8IvEJurZzYOsl;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;0LmhxBers8IQggTS9hfFOP;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;0uQNiT8PiNJgdmhDT83B4m;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;0vhGXO2kX9ggqXYTHrb_TZ;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;1FCJwLD5F4H8EdSyDhvyaa;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;1OeNFsercgIfrGCy8Ln2$X;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;1VXaKuRmtjIxQ6oEWOKyuL;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2JIUnqNTqHJ9pSXGSvQK_6;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2NcgzSthS7HRhaYbPrLmjE;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2OBl4qR6A7JQVXq3zGmW1T;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2YCLJg1IT$Jgq6ux25uo1O;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2_RqI_AxjYJgp8psie3Hif;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2iIi8vvtrQHQdZjIz76hkw;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2k7CshZztuJu3Wachrmg6P;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;2xzt9fWwC$Ggt6eWlzDa$M;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;33Oc8idxKhH9C8GVj_UxIC;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;3G3flUdH0MIfed2EUG7aa8;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;3R_JharelwGQuw4m3MCM2l;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;3u0ardGXPrGhBEKrqs9_ot;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;3uUoTaFcjOJPIhO9eRB5kJ;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D400;3v9LIIgWpEH8kaWrqcD773;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;0FNbEMStXEGQpwfkC$U3Dc;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;0G7eLhWxlcHwxMgUVxzHI_;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;0grPo9azW4GBjrLlh3Z1Ha;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;13sB1Us3W4JOU11TQ8XqSJ;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;18_QlYurTbJgcW_Cr7lsBT;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;1kjxhTMIlUGR95Z0xoz9FI;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;2B4RZtjwcmJhDAQLCcuCzl;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;2FOxM3qo5zGfzpGNTnSgPP;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D600;3wH1IQK$jOGucFVLhR6FJ9;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;Béton D800;0rZqjdFrneJBXpP_xlzxLC;POTEAU-009;"Materiau non assigne; Pset_ColumnCommon.FireRating vide"
+IfcColumn;Béton D800;2cShfL3GiMJBt32PstU9Im;POTEAU-010;"Materiau non assigne; Pset_ColumnCommon.FireRating vide"
+IfcColumn;Béton D800;3QEw0EkJRBJg3j683_9dNG;POTEAU-011;"Materiau non assigne; Pset_ColumnCommon.FireRating vide"
+IfcColumn;Béton D800;3h7eM$D0Y2I9o98udTr6Kq;POTEAU-011;"Materiau non assigne; Pset_ColumnCommon.FireRating vide"
+IfcColumn;CARRE 200 200 x 200;06LvETHq_4IRMUxMRDokXr;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;0AqnTQ6LKeHeVQ2Si3XU3r;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;0CvIqs8nayHQEVcgpvbZ5x;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;0cFgdUjLhKHOeX3eHzWXrh;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;0fPvy3xauMIAcf3HEg5DHB;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;0mml9LYMGhJwVwq42L0waF;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;0qLTIkSpCZHRkIdPXZLbIX;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;1LbaT$_hS3J9YaijmGOwsR;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;1orbALaN9VGwFxapJrnJfI;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;247j8RLiP3HRHAIcwrAmMy;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;25ZjU4flhXJxI8jivf7xtJ;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;29paWwrrw$J8rmL0iBmcJK;POTEAU-011;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;2Lt1t7CtUOHv2L$TwaQxI9;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;2ToMJgli3NGRkbn3BYiaqZ;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;2nfciRooU1JPzMGBk2oj3Q;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;2pgFnIJTxmIeceqqIunJy1;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;3Ii7wT8LGaJuhtsbWAsB_K;POTEAU-014;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;3JAqDstCaAJ9j0zFHheBDr;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;3pjo6PJGDKHubZ_9_wIJuq;POTEAU-012;Pset_ColumnCommon.FireRating vide
+IfcColumn;CARRE 200 200 x 200;3sdcjLzfdHIh5KqvOM6Vb7;POTEAU-013;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;04HqJ$I2_oGxdvKH9SlFyR;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0Cq8kJ6vV3IPNT1sEmrJgQ;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0F3Vu0Aq49HuxGe434uTiu;POTEAU-021;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0ImtTEQxP6Jxm5sFlEdafP;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0LAqcBZHjIIOsnPvev7nZA;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0_BM0zC4HHIxypQyntiHRn;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0dmoA0MGrAOgWBW5N6pV2Z;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0drsYLuj47IhVOkFT8sG9I;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0fAiyM_bjUJAEHetwgHA__;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0j4v_9Jv6HIuY52W0ftkGQ;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0juHa2hVb_JR_mypwgn_u6;POTEAU-021;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0jzotdeffWHevwnB8zTH2U;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0nP55Lqb$mHPJB0mdSrr$w;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0ulOKzraGhIOr0KMO6k8OI;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;0wJ$85RwrtHRQGJgA6OOJb;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;13YOgyYG84GgnqOTpX1C2w;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1C98FrXHLEUxAhGeJXxUBR;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1IRS7Pav5WGxAit3xfJmJ0;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1M1zPAYA7IGxhtVgQwwFwv;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1PJ65wo3sHGOOsZUWX7ISu;POTEAU-021;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1Qd_J5QvUvI9p0lDiyljJq;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1bX2D80QMzGAfOlm1yYdiq;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1jL_dyFE3II9Olv2x4Fqa3;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1jMzotEgqCJQAgZY6GephQ;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1oe0XRBQNdIQXDMhF5LTZg;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;1yhXbtbqAMH9DgQup_X4VY;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;21Zbm0L4fjHeLYhypCOAMZ;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;26F_mopHAqI9zT_HHvRNjL;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2B1RNsEdV3GwJz_DT5txR7;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2Ck8lTU3WnIRA1aJo07XBl;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2NFFgYuKbFbAOjm0FK54UN;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2X_LpxQpXBt9gwEW6Wlutr;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2aofhc9SA$GQXlMUrn2p8B;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2c4JNc$DsZHBIjDKTsSnQA;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2gEikF__XcIAZqgyVrVpo8;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2nNKBBtu3sGwdaN$J0Nx67;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2p6i$13WucGA9gL3uzYDk$;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2pzpuSlM$SHAaTt5j2i_P9;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2rYzgQquSpJuwkRCgiVnPt;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2tkFz7uyafJwvgiCII82KB;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2xnT39ShuDJwG32LgSD6BV;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;2xutU7o6MMJAXOuZLO$Uxg;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;316sDDabOAGe7K_yMla9p1;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;33GMxgdek6HOr3$xAOPPOf;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;37GM4vCQttI8G68bydrwNi;POTEAU-021;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;39md4U_APsGg9YxZfmuzbH;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3BdY7_0HAxGRPZa7h$v9ob;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3HRm7KafduIOOZ8AAUKmIZ;POTEAU-018;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3LaoPQ1wdhGv2ObBeBxSHA;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3Q2eqN9fQlJ8r2RwfeK_wj;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3_OOpqjLqTHPkl0B1ydm$c;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3d3jUnBg4AHg4PTAMavYwE;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3ggmsdqYLFGvNi5LKui6uK;POTEAU-020;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3i2G6T5B5FGuUy_gzTL3zB;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3i5RnsrnoKHxz6bY$8D6Mi;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3nRCDj$gowJvMzMvw5Bknt;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3nUs5jpenwHRoIa2kGSy7k;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3q8kuDrwjEcgdOQG0gcfud;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3slFlQayH6HRGslTJrfdy$;POTEAU-022;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3vjJ8ioZGpI8X35uPIQt6V;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3xXhuTczqOIhIVkIhxEM_g;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3zHsxbCMT5bvNCQlVDLz2v;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 300 300 x 290;3zqQ1DcrP0IOXJ0kzeEpA7;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;0Oplau97QXJfuHTrD7aK3L;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;0fniBjP9tlGerwdMM_vu0W;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;1AavN1dlrQIwYRsq$hZBWx;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;1b7PM1_Z8lGQ0lQRkA$QTL;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;1xHzvuu0wdIBTm64P0SUeQ;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;29aQKiqQ8aHf9qzv4Bt3yG;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;2dQqzgMEnfJ8sDSCXXBaf7;POTEAU-016;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;3DjUsSKLI7IvXFnGxmMKvm;POTEAU-017;Pset_ColumnCommon.FireRating vide
+IfcColumn;HEA 450 360 x 450;3Qu1UDXM1EH95hPPemW$d9;POTEAU-019;Pset_ColumnCommon.FireRating vide
+IfcDoor;Porte;05LI48aophHQaX1FHooq8Z;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;09sFNvSKn7JQGJZNeFbE3Z;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0Fl_ws8KEUGQOI6UNjqiIW;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0HHranNqu7JRF37JnOqjcQ;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0KVChsXLg0GADSMPxVhS$v;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0_0T32ZmGWGvGf_k4BFTbT;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0_TuCsOutAHhaQxr8uhWE2;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0acLLbZFsDHvuqfgmzJCJu;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0bBHGXlVQhHO$8hruXgd_E;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0bNxPJ9IrNHRgbM8JryISz;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0ey_sFeq_8IPtSlh7T6yb3;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0m9VhfB7pqGfQOIfwtJtaH;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0mHBwjKjiOHPYkPQj9sAl2;PORTE-025;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0oRBar3chvHOnmvnNNHzNp;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0q1YnfZ0P0GhmPKj$HT5II;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0qPfpl2442JgHVLXkailXh;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;0wn2fHHvGtH9SFWE1Py9Tw;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;19A_PPZP9mIA5WXz7kNX5x;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;19JPJxLSvPGhhT0oTI2Ta4;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;19XqTth_r7Q8BBLdezAGCO;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1CWb0Y7QKDHPqd3$JyztYP;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1Cf$P0AuTOGhXod5ZO50IW;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1EffoDdVvCCPfskZSc3qbu;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1FMs4IfZshIgXBLzCpzS2W;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1SVjcw1pERG9f$oojYA8An;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1VFSDjaoTSIh0bkkRig5sO;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1vKAKZcKm4GeZFcu64_4tI;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1vp_O8E92IIuRjWnvP$G2r;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1zYar1d0qOHPjWfo17AYUV;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;1zjG0XyfyTHeD_Ujb7wrVZ;PORTE-023;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;23HdAbIzhLIQiKizRVsH$o;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;248LxrWy0OGwwTGdAbvsRB;PORTE-012;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;24lLCqWIIGJRuD_bby6ZhP;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2HKth51hCVJxjHNibMMoT9;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2IIxheR8xdJOvSyLnL5xlS;PORTE-024;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2Ja3Mn8je$Jw0H4O9DEVsM;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2Kigxn_oNUJ8Hb8VNYh5Df;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2MG4f1Dq4VJfM$Jc$e9Lvh;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2O4_BJf7paGf0Uh1$3ysRG;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2RIyGCjj98KxfhQRSZInAF;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2X6V5ZQ3SkGhybr0cwAQrE;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2ZjpJS8rDhG805EmCjD4Wu;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2_bN6RC8O9IhkP6CwCxpjI;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2bEB$r1dGJHe_IYFMpECAu;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2cP2QPdfUwHQ6ltERJ7lGm;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2fo6MGzPXzIw7ugLNfkJ7c;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2ghputVHMPIxJgzstUaAn3;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2hLWaEMXnyIvp_YVWDNl71;PORTE-023;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2oxs666UJ4GO91_K16iKq$;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;2rmsh8MyO_HuCFAZk0sjzk;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;31aI8LgdGQGAnptFwqzNE$;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;34j8wytwyLGBzlUSp2IzNN;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;374a7fNq32JAei98wR0x7S;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3DPRBHu5i9IQzUUi$qZIfi;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3F9LHCEnC5HOkEpF4ssV8F;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3GVyc16AxhIgEyvSuShApE;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3GoC6enw5JIR$dRUPB7U1q;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3J0tFpgznVJAzZt3GjfQjO;PORTE-026;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3LGCx7TBRTHutyugGKDx3r;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3RSwvTc_cbHxgMEcq0gZXb;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3V26YZMsq1HA48wfXXS6jq;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3ZWyUboGyJJ9B7V53PxVfr;PORTE-023;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3hbRUkLOj3Tg7jpPQ8WiI8;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3iy0owrwjxJemY9PHxD6y8;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3jBap0JSxKHuEKX6XZbYQV;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3q3SAnPZsqHfieiGh6ek2A;PORTE-026;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3vgHP8FWxnHO8ZM_2a_WfF;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3vw23myGPYIAuiJJqni43O;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte;3y2sqpO8vsHB1dfuu0zytP;PORTE-023;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte avec tierce vitrée côté 2;03vDrOZDenJOLM9VZpikb4;PORTE-010;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte avec tierce vitrée côté 2;0iFKr8E$hPI9SlIRTWD6Jy;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte avec tierce vitrée côté 2;0yNxb_XPYIIfw8zxCKtuG7;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte avec tierce vitrée côté 2;2SecyLgK7oGBIMGzDeNtIg;PORTE-022;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte avec tierce vitrée côté 2;2YeqcBMiTdJwm4au5XPvOl;PORTE-009;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte avec tierce vitrée côté 2;3c8exnhRjvHenl8f2$WqQv;PORTE-009;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte coulissante;2xDYUEflNhJ8CwX5_zX1YK;PORTE-023;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte coulissante;3rMFDTziM_J98d1opqgE8Q;PORTE-023;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;09WOqAMrPAGxKbYg1vcdC7;PORTE-016;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;0Nh71$hpLnIfskGAGphTcT;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;19PxN7zE4oJ9iCCTLt8I3n;PORTE-016;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;1dKE5QWPeZGx39hqwgAGC9;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;2F1am$4H37IwbD8kjujQU8;PORTE-016;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;2NifRy9BIeHO5cgiK8VYZu;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;2mn227IVP6q9ialEhvQqDA;PORTE-016;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;30Yree5ixtHOBBzjYOvPbZ;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;3AB3_6tQpmI9yRQJgmRxzQ;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;3R9igHsz6lHgAJUpQP4lAY;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;3SH8ZyYZQHG9xjAHPpktTX;PORTE-016;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;3WEuYMQJr$HxioyJU$FFjO;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double;3XnFlnsHubJBghWJ9a02_T;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;07lb0UOWuqGuXFwFVtM4mJ;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;0skbc7JgYkG9T7gNGvyVYM;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;18UWySG5FuHhVgc5Lgn36u;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;2C83O1sGtHIRbdS057TJSn;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;2Q1Sxmi5c3HR8I_1rZIUBq;PORTE-011;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;2UhVcds9GBGhk__65IKl3m;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;3NFiq3V4U0H9S2QA4vRpWx;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;3SB4SqDWHqGv$sIQ_Zdkdi;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;3TKHSYWJxWIwvHyXLI3_XV;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte double asymétrique;3WDfFw$kgTGw7rApwKA3$e;PORTE-011;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte garage basculante;0CpIdesJJWJAQ0UwGSE9kG;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;06M_VN5TzANuEymNK5OQ5R;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;078ccf5Pr4OBbCI$TAyHDg;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0NgBhxxwb4WA9$1rKhWIXk;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0OwD33_LD9YukIOxoISDVr;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0PRK6EyQv7HACtsBUZ8hNr;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0Xh1yaslX7nuKkYqMg3ipa;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0Xpq_yf61A5PEfGFDqBJ7c;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0Y4Yif8sXF6P7f9w8gxv6n;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0jhun$ApD6VhzFME0FaLB_;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0u4InIPPP1kv9VNI4D4$ZF;PORTE-021;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0vqNoGJ0z5b9vgk7ZxRYZ8;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;0zIIsPNsvEk8GcECdR82bq;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1$5ZWUnzbECevHscyIljST;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;10WUV4fdr4leTZtUWOQA_z;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1Eh3JTelvCfhecGgt_ugAJ;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1JZNE_ib14GRC7_oU5zDV3;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1Kuo7On1HCsvGxtQvP_o9c;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1YMeCbQFvETuxUxsohyvkl;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1iJQOcGTf54h87vUwWkp4Q;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1nTPYQQGXCZhzBzfTzNqnR;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1qNJQqLrf33RkBKEu3j3hX;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1yB6Xs19v5Nx8WJtVNVeuI;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1ylOIIvZDCRRrzWhNdOLwe;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;1zmcaVI6zCZvfi_neguJ$H;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;22zBhNwlzE4uVLjVFV_Hn4;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2HXyLzUsb7TvsCPsSMqRso;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2LtuNG3Xb5lvIULXB_W4iD;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2TH6$00t93wxpgEYozEhMX;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2Wa3Gp0N57qfaJPgtl7_7X;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2XHgiZPIf3dPckz7GM1ZHx;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2fhleO3BfCQgL2pKWPCzn6;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2r_sLebAXC1ghddPUGmPPr;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;2vrU9WoOL9mha8HtPJ$SvA;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;32hFtbf9f6mxLe_iNBjEEs;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;39RsQBlk1A48OmCxN_GAlO;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3R6awr8X9CmBO$Y1aG$nAx;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3V4IH7W7HESRXwhl6vQf3$;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3VEEDZpjn8gx9NVBoqunPV;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3eza1ozKfDw9O$1UgbUSX9;PORTE-020;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3jIJV_xh9EwwPf7BwQlQ5x;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3mPi0rjRnFkvspGZSdrNXu;PORTE-018;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte pivotante;3ueQPxzlv1jfMkTBqsLrPn;PORTE-017;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;0qxCYwn8u8GPQu9ziyRiuS;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;1qmhFb0Kn6ih8BCECOuvLs;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;2GGcPZlfr4pvzFa4RCzsMh;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;2TXdcL7SRbIu5hNbbGTcQJ;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;2ZrIFxPVvVJhQYJshHR3Nj;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;2f09eYmIhDHOXQFqav7Run;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à enroulement rapide;3Jl7BL1uU_Iw4sm7REDy9o;PORTE-003;Pset_DoorCommon.FireRating vide
+IfcDoor;Porte à galandage;22uBNppdU7IxBDqsVgoTDo;PORTE-019;Pset_DoorCommon.FireRating vide
+IfcSlab;Bois - Lattage 300;2EN02ykeDRGvt3FaSe1EmK;DALLE-012;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;DALLE RDC 1110;0dpWfp8x7TJf_nntx4xc42;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;DALLE RDC 1110;2tTn$2TubaGQHKcQKb1BLW;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;DALLE RDC 1110;3GH0V5X7cuJ8idRkau5XCe;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Eau 2000;3ctMhzqE_mHRC5Ii4qimbL;DALLE-005;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Herbe 3000;1tRTXjZQP11fogNuBGJ2qs;DALLE-029;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Herbe 3000;2KptWPpcjEPOxGk91jIQWu;DALLE-029;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Herbe 3000;2WIoRZu$D7OOZBRE3P6xAf;DALLE-029;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Herbe 3000;3HZXWBIMjCdwFM9iP_QnAn;DALLE-029;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;IfcSlab;00U70jVAF4HBYXpXqjHIEa;PALIER-014;Pset_SlabCommon absent
+IfcSlab;IfcSlab;09zWenECYUIeRVamclAXDs;PALIER-014;Pset_SlabCommon absent
+IfcSlab;IfcSlab;1ZaixCc6fnJQchRmCYN0nq;PALIER-014;Pset_SlabCommon absent
+IfcSlab;IfcSlab;1u_nxmSUabGhQdNZ2Em60d;PALIER-004;Pset_SlabCommon absent
+IfcSlab;IfcSlab;28d2QzrEMwHPdz2ZHRX6Bz;PALIER-014;Pset_SlabCommon absent
+IfcSlab;IfcSlab;2OqjjW1n4QHQXRPa9s8mEr;PALIER-013;Pset_SlabCommon absent
+IfcSlab;IfcSlab;2d7U8tgjtZHPmwCmwEcR7X;PALIER-015;Pset_SlabCommon absent
+IfcSlab;IfcSlab;2gMTBl4YmcGQChuux3CE9m;PALIER-015;Pset_SlabCommon absent
+IfcSlab;IfcSlab;3HQQ8MefTpGhmXig9r5kC2;PALIER-014;Pset_SlabCommon absent
+IfcSlab;IfcSlab;3NvJPGLFm3GA9o4_ezByRC;PALIER-015;Pset_SlabCommon absent
+IfcSlab;PC- 24cm  240;006Gk3twJ9IRSW7Y3IBXxa;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0Icg7Zk3T7dx7ugAu5kZbY;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0JQckvvHKwJveunw83saV5;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0JSYWOuQ8BJx6fraZ_LX3Q;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0SEmC8EQSwJweIpVss0WT$;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0cJMAllzOjHugRbGI6ldMg;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0e3cTjoK3xG9rlIHtzQKhd;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0k3slxsmRUGOAmBXhHzdB9;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;0wxC3IN7_7H9_CzL1fxRib;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;1$cuwmYYsnJBQ6pxgzSKlw;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;1OfKWq8U1JIuIhASaTdDjy;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;1UOL3I9T_GGxovYnvdygLC;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;1mprCzFvCnHebo5m3kzlEQ;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;1mrrndKp2mJPS0llrmJEU5;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;20W0n4y0z7J85CfiCZwl1x;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;223_aF8gdoHA5$mkddv4FB;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;2DJXlkDzooIh1LCf03PEj8;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;2QBDUj9CYkIOyTe86ucp9P;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;2XMjsmGqM4JhMUnXFXk_kc;DALLE-018;"Materiau non assigne; Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;2c6qs2NoFqIgSO7Wc6lKRb;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;2hyTO8N7cXJPbwBCUcFRw4;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;2pFeStV9PtHwBmiTEtdjaK;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;31ehIu7fNsJxqV1lQQs4bB;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;31m6Y$kSmnGe7_pVuR1oar;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;38QK1ofQlfHxhqJT2JF4KF;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;3p325khcm1IxnZLWfG5xMg;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;3uOw56ErvFIxjs6caj1XWS;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- 24cm  240;3yRbSCEzfQIArhTtjlt0YJ;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- LAB- 24cm 240;2I2oHFOp2pHBipEcBa7lwl;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC- LAB- 24cm 240;3Td4yloVD9H8J2_tGTETda;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- CARRELAGE  388;0DyCxwavIEHucAZJHQdLby;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- CARRELAGE  388;0YoZEllqdbIvOIQCehe7Kj;DALLE-018;"Materiau non assigne; Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- CARRELAGE  388;1Kr$FC1dLjIuUvycATfNLS;DALLE-018;"Materiau non assigne; Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- CARRELAGE  388;2NtDtBpfMxJgwFp1sc7$7F;DALLE-018;"Materiau non assigne; Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- CARRELAGE  388;2qgZd9LtWcGvQrz89B5j_t;DALLE-018;"Materiau non assigne; Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- CARRELAGE  388;2wNtpgegWKIuNWjwG58iWr;DALLE-018;"Materiau non assigne; Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;0$89Zvg0CLIR4UJmOoHug$;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;07nvQevCi4J9v0Hs9LkNmi;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;0aF73QzTKIHQaU4Ce0578U;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;0aQea0jUxnIPsBomYxJCgP;DALLE-021;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;0lWi8LLn9WGhOrU7z1QPUc;DALLE-022;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;0lxLA8GbxLJAIhR67u7zIj;DALLE-022;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;0usmDqzkYGIQ208D5tuGjr;DALLE-021;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;1gqrmokUczHQso3LQD8mh_;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;1hnoyusrtDGPa4BOEq5qGW;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;1lRsypXVTEHgAUUhTPN4S3;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;2c4Cd0qHr5HAtyPBt2633T;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;2fcYmAohxvH8l6hOIrG$w9;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;2ijTwzD8adGxP0B9oI5XLI;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;2vBf1Eovx6Gh6is$oIyANv;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;2vjThR6lK2If3Rvgj2ZuAX;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;3GRiko772TJgTEaGWYhbgN;DALLE-021;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- Jardiniere 640;3dl0vPLj$AIxAsAu1Qr1Nc;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- TOIT 360;02TGTVTX7TIeSw6irF$k1V;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- TOIT 360;1Pl6sqxct6HwhK8yZay08E;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- TOIT 360;1geSScvM_jGfhGOSoAlX4e;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- TOIT 360;1w8x817hv6IgCIweBq7JBw;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- TOIT 360;2Q8y0M3gltIB$DQwEltSE6;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;PC-EXT- TOIT 360;3HP9NUh2LpIuKZRPBcyQRU;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 200;0OyfXJ130BHee_PEiddT8b;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 200;1Ou1b9UveGHg$ug8m78oF1;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 200;1_oqOEKTOyJv2AdoQLQ9nx;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 200;2IoyEkyS4YJvRetRaEbMwp;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;0QZuL9EaP9IBmGSFSYYZ7L;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;0s8y1jX2JNHPvDcY7D0X2V;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;0w0uC_4a6IGPkh6EmhjetC;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;1R86qKv8j8GRNBrm70PRXt;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;1miQpmgHzCJv$sIcpVlN63;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;2e8byxtUR5HQ5qv0pVtd2R;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;2zQ5RmqzdQIBfRHsItyTv3;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 22;3eo0g8RWhCHeDRyCF_Bcc0;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 561;1HDHNOoc3sJ9i2m5nubXAC;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 561;1LhIr4A09YGAYKfP_jw3uC;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 561;1O3AHLgmraHeBd1d0fE1IJ;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 561;2IKJ9HRcrpGedgQrYk_WWD;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 68;0Lh4QCIbSdHellHYkNWweX;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 68;0sJuli_07MGAcgQmAc9bPv;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 68;1vDk$kFch2He2rMwxmTly5;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Polychlorure de vinyle (PVC) 68;36wX4qp8qJJ9sqoN9V_ubT;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Vitrage 10;0pRpKPO6lFJgUZD51fdIEG;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Vitrage 10;2oeQm9EE7BJfEDzJtwDDG9;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Vitrage 10;391KIKvIRZH8EeKNvROa_t;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Vitrage 10;3lmFx8H4ihGwIoM5K9GEPj;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 1100;0jgWZiZTXBFwYGxbYpMdzY;DALLE-029;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 1121;0p1aqRMBibHQpuF6O6zkNn;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;094Chvkx__GQVF5zts$diu;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;0PfKgO1TrHHeY_eKZlNzBJ;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;0cChrcbmlWIeWYf2rtNIlF;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;1AEYhql8qsHhxfTd2atEsD;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;1VLrZHA1JoG8ea6V1D$Brf;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;2N75FISvtgJeYe$HmLSUW_;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;2YqM_gZdTFGwBJX9c_UVTc;DALLE-020;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;39sqwCyA9aIfFV6nnQRFB6;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 160;3Xc47h39HZGecP$ugCLqne;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;0Xq1nLf71FXA8gW2D0M5Up;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;0f8gjS1C9DOASDEk0laTgw;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;17lYP7hmYqGBpRaG0oVK9T;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;1H4HrT4gsAHfnB83Y9cWUj;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;1bxAmVHg14NOxh1gtm3g3E;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;1g4n19oVL119Yn30vYhuIK;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;23NfwaBF91wgt7j3VJbhmd;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;24Sc4V_V97nQrrm3M6p2H7;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;2H47hWs5vFF9GDLc_aISd9;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;2KvlN$YExOHgE5umaOiRa_;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;2M9VlbLzV4IBj14dde7ML1;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;2em4a9PW9EJg11B8JBdzjL;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 20;2zRqlBnhXDc9Cj907fGCNm;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 320;0mCAvghoJsJgQtN2AcLxmX;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 320;1jGEGjL_AWGPJ77lIju7JZ;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 320;2EsFSRxw97Ge04tUTScpd7;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 320;2r8eOHroN3HOB7DxTgAgbC;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 320;3Gz6aP_tLWGvBVpG4YxdZ9;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 320;3krBYXkJI2JxGsOOSqHBvg;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 340;0_G7eTJPiaJ9mXzaq5DzrP;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 480;1Ad7VU4VyWIeNYS6Z1O3$8;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 480;1fiHWXuYPYIuqXN1FRPPVb;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 480;1mv0cXqEaWHg_tvGqVfK3Z;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 480;2Oo958Is4wJwU_fQXIifz2;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 480;2mWJKRbRwdJPt1uqLrH54A;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 480;3evNK_cd8NGBxxYHlQL3Sf;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;1CioYBGb48HeWa5lWlBsL1;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;1JRXHrFxFGIezlyBIxYjC9;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;1czSMnuL0zJfpSxv$oo8kx;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;2$vOdBEnN3JuvMrklzGYL7;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;20MPgwqdZqGB4$Guk4x8_2;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;2Ez_AeZSbmGOiZVrGwWNAp;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;2Vu4szccsQJeaUkjq7eQ$i;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;2mVc9CcIFEGfVrqbEisGsm;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;3IgkdfomjNJg7MkbBy0BDr;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;3SUf_2etPBJQfgIXOCG44v;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;3Ue10JZKrmJg4vJGeGJ6Sj;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 50;3WJ4Mka64NGR53trEvIuTw;DALLE-036;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;00RESApVoQJ8it2bGjMpSy;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;01NgKhiSa$Gf7IfbKeN4FQ;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;054j2eACUZGwrpZL$F85Js;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;07JTUttMQfGAW67Vp_CUBA;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0COKyIxeV7HPKZTvKRC4cE;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0JrDdi1mn5HhiiYSodZbY1;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0QcPnRz9QMJv$EDrG0KALe;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0UgDuuQyB9Gws$TFsfr06U;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0ehae9LtCzIB_whp96ex6n;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0j3TxifEpuGeayIyvQCh3k;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0jAr0RXbe8GR0xmMLLQSHU;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0kI0QPISHLJBTzji_l9UM9;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0kPWn1XOpeHAXNh09scEWh;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0lpBSa9saiI8IHfUdNrNhJ;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0mU_1fBNmWIwuFIdVfivX7;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0sLUCqzs5mJeqyhFoAmBDK;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0zS6XHfimxGQ5vcuwbcn1X;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0zceRZUBOJIPY9aP$zs$4f;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;0zxP0aN7EqJvZrmXc2OXog;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;10C5EatqiqGA7U$v6yy90J;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;11geANxBovIflHLALEsMcm;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;11j61RNNGeGAaVcgMN3Gcy;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;11mB8kx6NRIhkNr8ObQ7C$;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;18sWdfa9bQIAqyeG3SWthc;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1AU6bUZvDdGBVrsD81A$Ig;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1F0eFvEhhpIwDrLWOFmKsb;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1FugncQxg1Hesay2qZDOfO;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1Iw7NFvFzIJPgb$768Iiml;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1Nzj5uZptcIhadfZQFzbWu;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1R9UXKrfYdJwUfj0QMtlGd;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1Z6nIQCWj8Jeq6g8nfJNrw;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1ZZYmp_rm2IggWZP$4le2O;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1_clKGtqtGHAB61Ub7D3uB;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1i9oLpOxEdJuKZOIQ6w7h5;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1jUl1JNopmGvfWn4Pfa8Pv;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1n1mhAlp0DI8YD35LtK9jM;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1nyDYwx$Z4JAE7w8rEztkN;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;1sN_S7Ngh3JQ3tFm6Ps$Fj;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;22iK$lZhm0HQ5rQzGA8L8c;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;23FCqvk16dHxO08sIHFDeS;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;23Xv3t8utqIPRxLeLjiVBA;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2NTCSsqrDVJeZ06$FpmYv7;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2QGTVuUVXRHu5$5XNFVJ4d;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2bwsEplVrXHvRMV_snY7Wd;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2fsPKtD4c1J8QD2phmahYr;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2ilCenB7DKHBvw$RidZvNE;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2rIKg8LBUFHQTHfa0yzEaJ;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2soqKou3FgHPwn0XXaQcSv;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;2vyNS$qF$TG9_Hm8GFeYG_;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3471uxKla1IA$Q8vwxy9zV;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;34KlnbtPmeGfiKmfCZygI5;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;39Z33SajHOH80hVY6S1Gkx;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3AFdO$b$FYJhtymuyLedya;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3CYHZvGyiDJgVVyNj4y0Kq;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3G7qWeyyiYIxxTbT0XTcR7;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3afnL7zOGLHBKnDhqNq4SG;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3bSC1ADf8gJBYVik23qGWq;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3ep9bptyuqHfZNnrdNr2S8;DALLE-018;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3gRI3aWsJmIBtOuBmSCy6l;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3iiC5VIuJOHQig5jibBKf3;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3jRGSyKRz2JflO35rWH79O;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3m45ufk4SBGvqtl5WXj_UH;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3omxQ7LpCdIQ88jF0nyq_Y;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3rdI$hIqA4JwG64hp27jCb;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3usGYW4LpxGhJDLqsue0a6;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3vQYtCHPj_HhwO$7loAkhq;DALLE-019;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 500;3y0iWHkkKsJQbtUIh9IvCH;DALLE-028;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 619;0CkBFeBeVRIfUsr0_7TNxa;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 640;0YVyscVo4QHABEtI8H7hoV;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 640;0bRKJkuAukHO_GBrrb7ZXZ;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 640;1BEMpaudyHIQy5V4WXZpsx;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 640;3S7Fxb31iEGQfoocKM_rMS;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 640;3Zy4ahTc9XHP8d3DyM0Hyl;DALLE-031;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 700;0OGgqetKedIvNL1s6BUsS6;DALLE-026;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 700;3xm8pwVfsFHg12j4$cI7s1;DALLE-022;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 797;3Mav41W$ZWGPU8dQujR9QP;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;01_yH2wH$fGei9HX2aUMi2;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;0M06Oepy1Bo9b_sdSVrWIq;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;0f3$vNGaDAVAu8NmiBf2I3;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;1ErNFC_IsCIhwMVCKQgBgF;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;2RFd8olgJaHwxqMIX3C_Ft;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;2VINveBkHFHO8QhCi1nGe_;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 800;31BYk84AD1MemZJoDFYJsr;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcSlab;Volume - Etude 803;2gTz956S9UJRBLqyXWBuya;DALLE-030;"Pset_SlabCommon.FireRating vide; Pset_SlabCommon.LoadBearing vide"
+IfcWall;Volume - Etude 1;2LkQj1hHSnHB6qtHbHM2wL;MUR_EXT-021;"Pset_WallCommon.FireRating vide; Pset_WallCommon.LoadBearing vide"
+IfcWall;Volume - Etude 20;25u_8xYihXHg$_o3uZqdlf;MUR_EXT-131;"Pset_WallCommon.FireRating vide; Pset_WallCommon.LoadBearing vide"
+IfcWall;Volume - Etude 20;3D17oGN_E2He0c84Mx9UpJ;MUR_EXT-130;"Pset_WallCommon.FireRating vide; Pset_WallCommon.LoadBearing vide"
+IfcWindow;Fenêtre;00xoSNoDgFIhTEQEB_JmeM;FENETRE-023;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;0c$1EYtfTYHwKXXOAmlN8B;FENETRE-007;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;0lBIgrGlcWGRQkxX6LymWj;FENETRE-016;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;0rbmayOFxDGP40Dtzqwnca;FENETRE-005;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;0trfalK5_nHvTIsGHguxuC;FENETRE-015;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;0xFVZeNcDCtw9UmvXfR8gF;FENETRE-018;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;15d1o9ul15RuTsE1_DUgiM;FENETRE-009;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;16dSt3zwmzJR$PpJp5jkrW;FENETRE-004;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;1FjBfNmi8nH9tle7Akaca$;FENETRE-017;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;1aja6rLKn1JBJjEzZ1PylP;FENETRE-014;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;1d5pY88d4zIhoc88hVtkpz;FENETRE-014;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;27i6jnXFPEYuCRo8n2SuxX;FENETRE-017;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;29OGa_q8gjH9$fexZy29Ix;FENETRE-011;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;2KLnKl6YMnGvqIJTeFgsQ$;FENETRE-013;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;2SePZNfPEIH8yl6DnY5Oe0;FENETRE-009;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;2rl1MW92XBHA3RJsJXnI8B;FENETRE-020;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;35BODDsYDE2v$v11pE$3c6;FENETRE-015;Pset_WindowCommon.FireRating vide
+IfcWindow;Fenêtre;3vURFFTTm7HuSrIfh7mhuQ;FENETRE-012;Pset_WindowCommon.FireRating vide

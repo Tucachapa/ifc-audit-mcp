@@ -1,0 +1,48 @@
+
+Fichier : examples/maquette_test.ifc  |  Schema : IFC4  |  Elements : 19
+Bilan : 10 element(s) incomplet(s) sur 19 (47 % complets)
+
+1. ELEMENTS PAR CATEGORIE
+
+Categorie  Nombre  Incomplets  Completude
+---------  ------  ----------  ----------
+IfcWall    9       6           33 %      
+IfcDoor    3       2           33 %      
+IfcSlab    3       0           100 %     
+IfcWindow  2       1           50 %      
+IfcBeam    1       1           0 %       
+IfcColumn  1       0           100 %     
+
+2. PRINCIPAUX MANQUES
+
+Categorie  Information manquante              Occurrences
+---------  ---------------------------------  -----------
+IfcWall    Pset_WallCommon.FireRating vide    6          
+IfcWall    Pset_WallCommon.LoadBearing vide   3          
+IfcBeam    Non rattache a un niveau           1          
+IfcBeam    Materiau non assigne               1          
+IfcBeam    Pset_BeamCommon absent             1          
+IfcDoor    Pset_DoorCommon.FireRating vide    1          
+IfcDoor    Nom manquant                       1          
+IfcDoor    Pset_DoorCommon absent             1          
+IfcWall    Materiau non assigne               1          
+IfcWindow  Pset_WindowCommon.FireRating vide  1          
+
+3. ANOMALIES PAR TYPE (corriger un type corrige tous ses elements)
+
+Categorie  Type              Elements  Manques                                                                                  
+---------  ----------------  --------  -----------------------------------------------------------------------------------------
+IfcBeam    Poutre orpheline  1         Materiau non assigne ; Non rattache a un niveau ; Pset_BeamCommon absent                 
+IfcDoor    Porte 02          1         Pset_DoorCommon.FireRating vide                                                          
+IfcDoor    (sans nom)        1         Nom manquant ; Pset_DoorCommon absent                                                    
+IfcWall    Mur ext 0B        1         Pset_WallCommon.FireRating vide                                                          
+IfcWall    Mur int 0         1         Pset_WallCommon.FireRating vide ; Pset_WallCommon.LoadBearing vide                       
+IfcWall    Mur ext 1B        1         Pset_WallCommon.FireRating vide                                                          
+IfcWall    Mur int 1         1         Pset_WallCommon.FireRating vide ; Pset_WallCommon.LoadBearing vide                       
+IfcWall    Mur ext 2B        1         Pset_WallCommon.FireRating vide                                                          
+IfcWall    Mur int 2         1         Materiau non assigne ; Pset_WallCommon.FireRating vide ; Pset_WallCommon.LoadBearing vide
+IfcWindow  Fenetre 02        1         Pset_WindowCommon.FireRating vide                                                        
+
+10 type(s) concerne(s) pour 10 element(s)
+
+Anomalies exportees : examples/anomalies_exemple.csv

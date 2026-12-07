@@ -1,0 +1,11 @@
+﻿Categorie;Type;GlobalId;Nom;Manques
+IfcBeam;Poutre orpheline;0L$jGT2Yz0Tge_TMfY_xxO;Poutre orpheline;"Non rattache a un niveau; Materiau non assigne; Pset_BeamCommon absent"
+IfcDoor;(sans nom);1Ksuw7H4b5ZBTJZt$REzg7;(sans nom);"Nom manquant; Pset_DoorCommon absent"
+IfcDoor;Porte 02;190dk$2QL4HeZwNs9z6bnJ;Porte 02;Pset_DoorCommon.FireRating vide
+IfcWall;Mur ext 0B;1Xbl5iZ4PAQwuDJ_WI0JZg;Mur ext 0B;Pset_WallCommon.FireRating vide
+IfcWall;Mur ext 1B;3Pn8Hev$LD2g3zOAqsBkjV;Mur ext 1B;Pset_WallCommon.FireRating vide
+IfcWall;Mur ext 2B;0JF_bZta51xP52R3LrZAz0;Mur ext 2B;Pset_WallCommon.FireRating vide
+IfcWall;Mur int 0;20WOQ4JA59HOxwL_ek2fF0;Mur int 0;"Pset_WallCommon.FireRating vide; Pset_WallCommon.LoadBearing vide"
+IfcWall;Mur int 1;0sHzBZ8BPDkOHnVTfkVdUR;Mur int 1;"Pset_WallCommon.FireRating vide; Pset_WallCommon.LoadBearing vide"
+IfcWall;Mur int 2;3KVG0w2tjA69b7IODgzGtA;Mur int 2;"Materiau non assigne; Pset_WallCommon.FireRating vide; Pset_WallCommon.LoadBearing vide"
+IfcWindow;Fenetre 02;105v0kxVzFQuUdQ2lHOVrV;Fenetre 02;Pset_WindowCommon.FireRating vide
